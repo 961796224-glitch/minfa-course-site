@@ -1,0 +1,532 @@
+{
+ "sharecode": "AUIWDA4OXK",
+ "base": "https://civil-law-lab.app.workbuddy.host",
+ "total": 8,
+ "covered": 70,
+ "map": {
+  "c2-8": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c7-3-3": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-1-2": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-6": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-1-2": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-1-3": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-3-4": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c5-1-3": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-7-1": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-3-3": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-2-2": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-6-2": [
+   {
+    "title": "第一讲_民法概述",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/16abda4620__%E7%AC%AC%E4%B8%80%E8%AE%B2_%E6%B0%91%E6%B3%95%E6%A6%82%E8%BF%B0.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c7-4-2": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-5": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-5-2": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-2": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-3": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-4": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c2-7": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-6-2": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c1-4": [
+   {
+    "title": "第二讲_民法的基本原则",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/6523c69f7c__%E7%AC%AC%E4%BA%8C%E8%AE%B2_%E6%B0%91%E6%B3%95%E7%9A%84%E5%9F%BA%E6%9C%AC%E5%8E%9F%E5%88%99.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-3-4": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c10-3-1": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-3-2": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c11-2-1": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c11-2-2": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-2": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-4-1": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-5-3": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-1-3": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-5-1": [
+   {
+    "title": "第三讲_民事法律关系",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/3889f54cc8__%E7%AC%AC%E4%B8%89%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-2-4": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-1-1": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-3-2": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-3-3": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c10-5": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-2-1": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-2-3": [
+   {
+    "title": "第四讲_自然人_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/a3a4cfa54a__%E7%AC%AC%E5%9B%9B%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-5-3": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-7": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-4-3": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-3-4": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-5-1": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-4-2": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c4-5-2": [
+   {
+    "title": "第五讲_自然人_下",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/845204a17b__%E7%AC%AC%E4%BA%94%E8%AE%B2_%E8%87%AA%E7%84%B6%E4%BA%BA_%E4%B8%8B.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c6-4": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c6-1-1": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c6-1-2": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c6-2": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c6-3-1": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c3-1-1": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   },
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c5-1-2": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c5-3-1": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c5-4-2": [
+   {
+    "title": "第七讲_非法人组织",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/997cfa094d__%E7%AC%AC%E4%B8%83%E8%AE%B2_%E9%9D%9E%E6%B3%95%E4%BA%BA%E7%BB%84%E7%BB%87.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c7-3-5": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c7-3-4": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c7-4-1": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c10-4": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c10-3-2": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c10-3-3": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c11-2-6": [
+   {
+    "title": "第八讲_民事权利",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/eae735cb66__%E7%AC%AC%E5%85%AB%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%9D%83%E5%88%A9.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-7": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-3": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-6": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-8": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-4": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-5": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-4": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-2-1": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ],
+  "c8-3-3": [
+   {
+    "title": "第九讲_民事法律行为_上",
+    "url": "https://civil-law-lab.app.workbuddy.host/files/ac0252f64f__%E7%AC%AC%E4%B9%9D%E8%AE%B2_%E6%B0%91%E4%BA%8B%E6%B3%95%E5%BE%8B%E8%A1%8C%E4%B8%BA_%E4%B8%8A.pptx?sharecode=AUIWDA4OXK"
+   }
+  ]
+ }
+}

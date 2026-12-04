@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { CHAPTER_COLORS, type KnowledgeNode } from '../data/knowledge'
 import type { CaseItem } from '../data/cases'
 import type { QuestionItem } from '../data/questions'
@@ -16,6 +16,26 @@ interface Props {
 }
 
 const LEVEL_NAMES = ['核心', '章节', '知识点', '要点']
+
+interface PptItem { title: string; url: string }
+type PptMap = Record<string, PptItem[]>
+let pptMapCache: PptMap | null = null
+let pptMapPromise: Promise<PptMap> | null = null
+
+function loadPptMap(): Promise<PptMap> {
+  if (pptMapCache) return Promise.resolve(pptMapCache)
+  if (!pptMapPromise) {
+    pptMapPromise = fetch('./ppt-mapping.json')
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((j: { map?: PptMap }) => (pptMapCache = j.map || {}))
+      .catch(() => (pptMapCache = {}))
+  }
+  return pptMapPromise
+}
+
+function fmtFileName(title: string): string {
+  return title.replace(/_/g, ' ')
+}
 
 function caseTypeStyle(type: string): { bg: string; text: string; label: string } {
   if (type.includes('真实') && type.includes('经典'))
@@ -42,6 +62,13 @@ export default function DetailPanel({
   const [openCase, setOpenCase] = useState<string | null>(null)
   const [openQ, setOpenQ] = useState<string | null>(null)
   const [showAns, setShowAns] = useState<string | null>(null)
+  const [ppts, setPpts] = useState<PptItem[]>([])
+
+  useEffect(() => {
+    let alive = true
+    loadPptMap().then((m) => { if (alive) setPpts(m[node.id] || []) })
+    return () => { alive = false }
+  }, [node.id])
 
   return (
     <aside className="flex w-[380px] shrink-0 flex-col border-l border-[#e3ddcf] bg-white/90 backdrop-blur">
@@ -92,6 +119,31 @@ export default function DetailPanel({
             <p className="rounded-lg border border-[#e9dfc4] bg-[#fbf7ea] px-3 py-2 text-sm leading-6 text-[#6b5b2e]">
               {node.law}
             </p>
+          </section>
+        )}
+
+        {ppts.length > 0 && (
+          <section className="mb-4">
+            <h3 className="mb-1.5 text-xs font-bold tracking-widest text-[#9a8f6f]">
+              关联课件 · 平台挂载的 PPT（{ppts.length}）
+            </h3>
+            <div className="space-y-2">
+              {ppts.map((p) => (
+                <a
+                  key={p.url}
+                  href={p.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 rounded-lg border border-[#e8e2d2] bg-[#fbf8ef] px-3 py-2 text-[13px] text-[#333a4a] hover:bg-[#f6f1e0]"
+                >
+                  <span className="inline-block shrink-0 rounded bg-[#c08a2e] px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                    PPT
+                  </span>
+                  <span className="flex-1 leading-5">{fmtFileName(p.title)}</span>
+                  <span className="shrink-0 text-xs text-[#c08a2e]">打开 ↗</span>
+                </a>
+              ))}
+            </div>
           </section>
         )}
 
