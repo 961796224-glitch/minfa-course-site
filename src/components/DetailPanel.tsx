@@ -17,20 +17,21 @@ interface Props {
 
 const LEVEL_NAMES = ['核心', '章节', '知识点', '要点']
 
-interface PptItem { title: string; url: string }
-type PptMap = Record<string, PptItem[]>
-let pptMapCache: PptMap | null = null
-let pptMapPromise: Promise<PptMap> | null = null
+interface SlideRef { course: string; page: number; title: string }
+interface CourseRef { id: string; title: string; url: string; count: number }
+interface SlidesData { courses: CourseRef[]; nodePages: Record<string, SlideRef[]> }
+let slidesCache: SlidesData | null = null
+let slidesPromise: Promise<SlidesData> | null = null
 
-function loadPptMap(): Promise<PptMap> {
-  if (pptMapCache) return Promise.resolve(pptMapCache)
-  if (!pptMapPromise) {
-    pptMapPromise = fetch('./ppt-mapping.json')
-      .then((r) => (r.ok ? r.json() : {}))
-      .then((j: { map?: PptMap }) => (pptMapCache = j.map || {}))
-      .catch(() => (pptMapCache = {}))
+function loadSlides(): Promise<SlidesData> {
+  if (slidesCache) return Promise.resolve(slidesCache)
+  if (!slidesPromise) {
+    slidesPromise = fetch('./slides-data.json')
+      .then((r) => (r.ok ? r.json() as Promise<SlidesData> : Promise.resolve({ courses: [], nodePages: {} } as SlidesData)))
+      .then((j: SlidesData) => (slidesCache = j))
+      .catch(() => (slidesCache = { courses: [], nodePages: {} }))
   }
-  return pptMapPromise
+  return slidesPromise
 }
 
 function fmtFileName(title: string): string {
@@ -62,13 +63,18 @@ export default function DetailPanel({
   const [openCase, setOpenCase] = useState<string | null>(null)
   const [openQ, setOpenQ] = useState<string | null>(null)
   const [showAns, setShowAns] = useState<string | null>(null)
-  const [ppts, setPpts] = useState<PptItem[]>([])
+  const [sdata, setSdata] = useState<SlidesData | null>(null)
 
   useEffect(() => {
     let alive = true
-    loadPptMap().then((m) => { if (alive) setPpts(m[node.id] || []) })
+    loadSlides().then((d) => { if (alive) setSdata(d) })
     return () => { alive = false }
-  }, [node.id])
+  }, [])
+
+  const slideRefs = sdata?.nodePages[node.id] || []
+  const pptList = slideRefs.length
+    ? slideRefs
+    : (sdata?.courses || []).filter((c) => c.title.replace(/_/g, ' ') === node.label).map((c) => ({ course: c.id, page: 1, title: c.title }))
 
   return (
     <aside className="flex w-[380px] shrink-0 flex-col border-l border-[#e3ddcf] bg-white/90 backdrop-blur">
@@ -122,27 +128,56 @@ export default function DetailPanel({
           </section>
         )}
 
-        {ppts.length > 0 && (
+        {pptList.length > 0 && (
           <section className="mb-4">
             <h3 className="mb-1.5 text-xs font-bold tracking-widest text-[#9a8f6f]">
-              关联课件 · 平台挂载的 PPT（{ppts.length}）
+              关联课件 · 可在线逐页阅读（{new Set(pptList.map((r) => r.course)).size} 份）
             </h3>
             <div className="space-y-2">
-              {ppts.map((p) => (
-                <a
-                  key={p.url}
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 rounded-lg border border-[#e8e2d2] bg-[#fbf8ef] px-3 py-2 text-[13px] text-[#333a4a] hover:bg-[#f6f1e0]"
-                >
-                  <span className="inline-block shrink-0 rounded bg-[#c08a2e] px-1.5 py-0.5 text-[10px] font-semibold text-white">
-                    PPT
-                  </span>
-                  <span className="flex-1 leading-5">{fmtFileName(p.title)}</span>
-                  <span className="shrink-0 text-xs text-[#c08a2e]">打开 ↗</span>
-                </a>
-              ))}
+              {Array.from(new Set(pptList.map((r) => r.course))).map((cid) => {
+                const refs = pptList.filter((r) => r.course === cid)
+                const course = sdata?.courses.find((c) => c.id === cid)
+                const pages = Array.from(new Set(refs.map((r) => r.page))).sort((a, b) => a - b)
+                const href = `#/slides?course=${encodeURIComponent(cid)}&page=${pages[0] || 1}`
+                return (
+                  <div key={cid} className="overflow-hidden rounded-lg border border-[#e8e2d2]">
+                    <a
+                      href={href}
+                      className="flex items-center gap-2 bg-[#fbf8ef] px-3 py-2 hover:bg-[#f6f1e0]"
+                    >
+                      <span className="inline-block shrink-0 rounded bg-[#c08a2e] px-1.5 py-0.5 text-[10px] font-semibold text-white">
+                        PPT
+                      </span>
+                      <span className="flex-1 text-[13px] font-medium leading-5 text-[#333a4a]">
+                        {fmtFileName(course?.title || refs[0].title)}
+                      </span>
+                      <span className="shrink-0 text-xs text-[#c08a2e]">在线阅读 ↗</span>
+                    </a>
+                    {pages.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1 border-t border-[#eee6cf] bg-white px-3 py-2">
+                        <span className="mr-1 text-[11px] text-[#a89f88]">本知识点页码</span>
+                        {pages.slice(0, 12).map((p) => (
+                          <a
+                            key={p}
+                            href={`#/slides?course=${encodeURIComponent(cid)}&page=${p}`}
+                            className="rounded border border-[#d8d2bf] px-1.5 py-0.5 text-[11px] text-[#6b5b2e] hover:bg-[#fbf7ea]"
+                          >
+                            P{p}
+                          </a>
+                        ))}
+                        {pages.length > 12 && <span className="text-[11px] text-[#a89f88]">+{pages.length - 12}</span>}
+                      </div>
+                    )}
+                    {course?.url && (
+                      <div className="border-t border-[#eee6cf] bg-white px-3 py-1.5 text-right">
+                        <a href={course.url} target="_blank" rel="noopener noreferrer" className="text-[11px] text-[#a89f88] hover:text-[#c08a2e]">
+                          下载原版 ↗
+                        </a>
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
             </div>
           </section>
         )}

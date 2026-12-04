@@ -3,6 +3,7 @@ import SiteNav from './components/SiteNav'
 import Home from './pages/Home'
 import Minfa1Page from './pages/Minfa1Page'
 import GraphPage from './pages/GraphPage'
+import SlidesPage from './pages/SlidesPage'
 import CasesPage from './pages/CasesPage'
 import QuizPage from './pages/QuizPage'
 import ExamPage from './pages/ExamPage'
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/minfa1" element={<Minfa1Page />} />
           <Route path="/graph" element={<GraphPage />} />
+          <Route path="/slides" element={<SlidesPage />} />
           <Route path="/cases" element={<CasesPage />} />
           <Route path="/quiz" element={<QuizPage />} />
           <Route path="/exam" element={<ExamPage />} />

@@ -5,6 +5,7 @@ const links = [
   { to: '/', label: '课程群首页', end: true },
   { to: '/minfa1', label: '民法学1' },
   { to: '/graph', label: '知识图谱' },
+  { to: '/slides', label: '课件浏览' },
   { to: '/cases', label: '案例库' },
   { to: '/quiz', label: '题库' },
   { to: '/exam', label: '在线自测' },

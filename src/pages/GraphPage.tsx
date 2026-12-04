@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import KnowledgeGraph, { type GraphApi } from '../components/KnowledgeGraph'
 import DetailPanel from '../components/DetailPanel'
@@ -83,6 +83,29 @@ export default function GraphPage() {
     graphApi.current?.locate(c.id)
     setSelected(c)
   }
+
+  // 支持从课件阅读器 ?node=xxx 跳回并自动选中定位
+  useEffect(() => {
+    const nid = searchParams.get('node')
+    if (!nid) return
+    const find = (n: KnowledgeNode): KnowledgeNode | null => {
+      if (n.id === nid) return n
+      for (const c of n.children ?? []) {
+        const r = find(c)
+        if (r) return r
+      }
+      return null
+    }
+    const target = find(knowledgeTree)
+    if (target) {
+      setSelected(target)
+      const t = setTimeout(() => {
+        graphApi.current?.expandNode(target.id)
+        graphApi.current?.locate(target.id)
+      }, 300)
+      return () => clearTimeout(t)
+    }
+  }, [searchParams])
 
   return (
     <div className="flex h-full flex-col bg-[#f7f5f0] text-[#1c2437]">
